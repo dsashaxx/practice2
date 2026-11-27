@@ -1,6 +1,0 @@
-{"id": 1, "owner_name": "Анна", "status": "active", "valid_from": "2026-11-27 19:20:55.876000+00:00", "valid_to": "2026-11-27 19:40:04.043491+00:00", "is_current": false}
-{"id": 1, "owner_name": "Борис", "status": "active", "valid_from": "2026-11-27 19:40:04.043491+00:00", "valid_to": "2026-11-27 19:40:09.471394+00:00", "is_current": false}
-{"id": 1, "owner_name": "Борис", "status": "closed", "valid_from": "2026-11-27 19:40:09.471394+00:00", "valid_to": null, "is_current": true}
-{"id": 2, "owner_name": "Пётр", "status": "blocked", "valid_from": "2026-11-27 19:20:55.879000+00:00", "valid_to": "2026-11-27 19:40:32.872446+00:00", "is_current": false}
-{"id": 2, "owner_name": "Пётр", "status": "active", "valid_from": "2026-11-27 19:40:32.872446+00:00", "valid_to": null, "is_current": true}
-{"id": 3, "owner_name": "Мария", "status": "closed", "valid_from": "2026-11-27 19:20:55.880000+00:00", "valid_to": "2026-11-27 19:41:56.190420+00:00", "is_current": false}
